@@ -1,0 +1,10 @@
+type SignupResult = 
+ variant {
+   duplicate;
+   invalidEmail;
+   ok: record {count: nat;};
+ };
+service : {
+  getWaitlistCount: () -> (nat) query;
+  joinWaitlist: (email: text) -> (SignupResult);
+}

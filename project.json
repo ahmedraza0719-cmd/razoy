@@ -1,0 +1,23 @@
+{
+  "overview": "RAZOY is a cinematic brand landing page for a high-fashion futuristic tailoring brand. Features a dramatic hero with the RAZOY wordmark, an editorial product lookbook grid, a brand story narrative section, and an exclusive waitlist signup — all wrapped in a dark luxury aesthetic with silver accents and scroll-triggered animations.",
+  "features": [
+    "Full-viewport hero with RAZOY wordmark and animated dark aesthetic",
+    "Editorial product lookbook grid with hover interactions and lightbox",
+    "Brand story section with scroll-triggered cinematic reveals",
+    "Exclusive waitlist email signup with validation and success state",
+    "Sticky navigation with smooth scroll-to-section",
+    "Fully responsive dark luxury design across all screen sizes"
+  ],
+  "category": "fashion-lifestyle",
+  "tags": [
+    "fashion",
+    "brand",
+    "landing-page",
+    "luxury",
+    "showcase",
+    "editorial",
+    "dark-theme",
+    "waitlist"
+  ],
+  "last_updated": "2026-05-07T06:22:26.952Z"
+}
